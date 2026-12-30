@@ -1,0 +1,17 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+lean -j2 -DwarningAsError=true submission/Solution.lean
+'YME5.common_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.two_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.square_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.finite_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.transfer_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.energy_of_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.power_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.quadratic_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.cubic_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.endpoint_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YME5.exact_nonattainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Lean accepted the file. All 13 axiom reports matched.

@@ -1,0 +1,7 @@
+r=2  p=11/36  alternative points 2, 1/5  comparator point 1
+  offset 1h  alternative=3/16  comparator=1/4  common=7/32 +/- 1/32
+  offset 2h  alternative=5/64  comparator=1/16  common=9/128 +/- 1/128
+r=3  p=1/4  alternative points 2, 1/2  comparator point 1
+  offset 1h  alternative=7/32  comparator=1/4  common=15/64 +/- 1/64
+  offset 3h  alternative=67/2048  comparator=1/64  common=99/4096 +/- 35/4096
+PASS. 3388 quadratic instances. Pivot at zero, interior, half = [2907, 307, 174].
